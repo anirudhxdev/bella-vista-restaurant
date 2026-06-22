@@ -53,6 +53,38 @@
     cursor: pointer;
 }
 
+/*HERO*/
+.hero{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.65)
+    ),
+    linear-gradient(
+        135deg,
+        #111827,
+        #7c2d12
+    );
+}
+.hero-content{
+    max-width: 850px;
+}
+.hero-badge{
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 50px;
+    background:rgba(245,158,11,.15);
+    border: 1px solid rgba(245,158,11,.4);
+    color: #f59e0b;
+    margin-bottom: 25px;
+}
+
 /* Mobile*/
 @media(max-width:768px){
     .navbar{
